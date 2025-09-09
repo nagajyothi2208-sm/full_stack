@@ -1,0 +1,66 @@
+<html>
+    <head>
+        <title>Student Registration</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                background-color: #f4f4f4;
+                margin: 0;
+                padding: 0;
+            }
+            .form-container {
+                background-color: #fff;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 4px rgba(206, 22, 145, 0.968);
+                width: 400px;
+                margin: 50px auto;
+            }
+            .form-container h2 {
+                text-align: center;
+                color: #260db6;
+            }
+            form {
+            display: grid;
+            grid-template-columns: 1fr 2fr;
+            grid-gap: 10px;
+          }
+          button {
+            grid-column: span 2;
+            padding: 10px;
+            background: #67d6ecfa;
+            color: rgb(231, 102, 102);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #d47850;
+            transform: scale(1.05);
+        }
+
+        </style>
+    </head>
+    <body>
+        <div class="form-container"></div>
+        <h2>Student Registration Form</h2>
+        <form class="form">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email">
+            <label for="gender">Gender</label>
+            <input></input>
+            <input type="radio" id="male" name="gender" value="Male">Male</button>
+            <input type="radio" id="female" name="gender" value="Female">Female</button>
+            <label for="hobbies">Hobbies</label>
+            <input type="checkbox" id="hobbies" name="hobbies">Hobbies</button>
+            <label for="phone">Phone</label>
+            <input type="text" id="phone" name="text" placeholder="Phone">
+            <label for="password">password</label>
+            <input type="password" id="password" name="password">
+            <button type="submit">Submit</button>
+        </div>
+        </form>
+    </body>
+</html>
