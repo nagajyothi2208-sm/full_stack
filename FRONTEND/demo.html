@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:400,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Jane Doe</h1>
+    <p>Full Stack Developer & UI Enthusiast</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    <!-- About -->
+    <section id="about" class="about">
+      <div class="about-img">
+        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Jane Doe">
+      </div>
+      <div class="about-text">
+        <h2 class="section-title">About Me</h2>
+        <p>
+          Hi! I'm Jane, a passionate developer crafting modern web experiences.
+          I love building scalable apps, designing beautiful interfaces,
+          and solving real-world problems with code. Let's create something amazing together!
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills">
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">React</div>
+        <div class="skill-card">Node.js</div>
+        <div class="skill-card">MongoDB</div>
+        <div class="skill-card">Git & GitHub</div>
+        <div class="skill-card">UI/UX Design</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects">
+        <div class="project-card">
+          <img class="project-img" src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=400&q=80" alt="Project 1">
+          <div class="project-content">
+            <div>
+              <div class="project-title">Portfolio Website</div>
+              <div class="project-desc">A personal portfolio site built with React and styled-components, featuring responsive design and smooth animations.</div>
+            </div>
+            <a class="project-link" href="#" target="_blank">View Project</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-img" src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80" alt="Project 2">
+          <div class="project-content">
+            <div>
+              <div class="project-title">Task Manager App</div>
+              <div class="project-desc">A full-stack MERN app for managing tasks, with authentication, real-time updates, and a clean UI.</div>
+            </div>
+            <a class="project-link" href="#" target="_blank">View Project</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <img class="project-img" src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=400&q=80" alt="Project 3">
+          <div class="project-content">
+            <div>
+              <div class="project-title">Weather Dashboard</div>
+              <div class="project-desc">A responsive dashboard that fetches live weather data using APIs, with charts and location search.</div>
+            </div>
+            <a class="project-link" href="#" target="_blank">View Project</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2 class="section-title">Contact</h2>
+      <form class="contact-form">
+        <div>
+          <input type="text" placeholder="Your Name" required>
+        </div>
+        <div>
+          <input type="email" placeholder="Your Email" required>
+        </div>
+        <div>
+          <textarea placeholder="Your Message" required></textarea>
+        </div>
+        <button type="submit">Send</button>
+      </form>
+    </section>
+  </div>
+
+  <footer>
+    &copy; 2024 Jane Doe. All rights reserved.
+  </footer>
+</body>
+</html>

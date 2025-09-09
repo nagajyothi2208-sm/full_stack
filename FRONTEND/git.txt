@@ -1,0 +1,2 @@
+git config --global user.name "Nagajyothi"
+git config --global user.email "nagajyothi2169@gmail.com"

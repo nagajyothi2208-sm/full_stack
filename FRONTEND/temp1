@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>Bio data</title>
+    </head>
+    <body>
+        <h1>Bio data</h1>
+        <h2>personal information</h2>
+        <ul>
+            <li>Name:NagaJyothi</li>
+            <li>Date of birth:25-03-2006</li>
+        </ul>
+        <h2>Education</h2>
+        <ol>
+            <li>ssc in vani school</li>
+            <li>intermediate in SVJC</li>
+            <LI>BTech in CSM at SRIT</LI>
+        </ol>
+        <table border="l">
+            <tr>
+                <th>S.NO</th>
+                <th>COURSES</th>
+                <th>MARKS</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>java</th>
+                <td>90</td>   
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>ML</td>
+                <td>85</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>CVML</td>
+                <td>92</td>
+            </tr>
+        </table>
+        <form>
+            <h2>REGISTRATION FORM</h2>
+            <label for="Name">Name:</label>
+            <textarea id="name" name="name" rows="2" cols="30"></textarea><br>
+            <label for="Roll no">Roll no</label>
+            <textarea id="name" name="name" rows="1" cols="20"></textarea><br>
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br>
+            <label for="Course" >Course:</label>
+            <input type id="Course" name="Course" required><br>
+            <input type="submit" value="submit">
+        </form>
+    </body>
+</html>
